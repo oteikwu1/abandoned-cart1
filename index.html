@@ -214,25 +214,26 @@
                         <tr>
                             <td align="center" bgcolor="#4F42B5" style="border-radius:6px;">
 
-                                <!--[if mso]>
+                            <!--[if mso]>
                             <v:roundrect
                                 xmlns:v="urn:schemas-microsoft-com:vml"
                                 xmlns:w="urn:schemas-microsoft-com:office:word"
                                 href="{{ event.extra.checkout_url }}"
-                                style="height:50px;v-text-anchor:middle;width:300px;"
+                                style="height:50px;v-text-anchor:middle;width:350px;"
                                 arcsize="10%"
                                 strokecolor="#4F42B5"
                                 fillcolor="#4F42B5">
                                 <w:anchorlock/>
-                                <center style="color:#ffffff;
+                                <center style="
+                                    color:#ffffff;
                                     font-family:Helvetica,sans-serif;
-                                    font-size:16px;font-weight:bold;">
+                                    font-size:16px;
+                                    font-weight:bold;
+                                    padding:0 20px;">
                                     RETURN TO YOUR CHECKOUT
                                 </center>
                             </v:roundrect>
                             <![endif]-->
-
-                                <!--[if !mso]><!-->
                                 <a href="{{ event.extra.checkout_url }}" class="cta-button" target="_blank" style="display:inline-block;
                                 background-color:#4F42B5;
                                 color:#FFFFFF;
@@ -261,13 +262,13 @@
             <tr>
                 <td>
 
-                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#3a3a3a;
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color:#0E1524;
                     color:#ffffff;
                     font-family:'Poppins',sans-serif;">
 
                         <!-- SUPPORT MESSAGE -->
                         <tr>
-                            <td style="padding:25px 3px 20px;">
+                            <td style="padding:25px 3px 0px;">
                                 <p style="text-align:center;
                                 font-size:14px; line-height:1.6;
                                 color:#ffffff; font-size:16px; line-height:1.6;">
@@ -320,8 +321,8 @@
 
                         <!-- SUBSCRIPTION MESSAGE -->
                         <tr>
-                            <td align="center" style="padding:0 20px 20px;">
-                                <p style="font-size:12px;
+                            <td align="center" style="padding:0 20px 0px;">
+                                <p style="font-size:16px;
                                 line-height:1.6;
                                 color:#ffffff;">
                                     You're receiving this because you signed
@@ -332,9 +333,9 @@
 
                         <!-- PREFERENCES AND UNSUBSCRIBE -->
                         <tr>
-                            <td align="center" style="padding:0 15px 30px;">
+                            <td align="center" style="padding:0 15px 20px;">
 
-                                <p style="font-size:12px;
+                                <p style="font-size:14px;
                                 line-height:1.6; font-weight:bold;">
 
                                     <a href="{% manage_preferences_link %}" style="color:#FFFFFF;
