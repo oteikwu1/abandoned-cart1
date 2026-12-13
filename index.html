@@ -40,6 +40,7 @@
             margin: 0 auto;
             overflow: hidden;
             padding-bottom: 60px;
+            border-spacing: 0;
         }
 
         table,
@@ -47,6 +48,7 @@
             border-collapse: collapse;
             mso-table-lspace: 0pt;
             mso-table-rspace: 0pt;
+            border-spacing: 0;
         }
 
         img {
@@ -60,7 +62,7 @@
 
         p {
             display: block;
-            margin: 13px 0;
+            margin:  0;
         }
 
         @media (prefers-color-scheme: dark) {
@@ -106,7 +108,7 @@
                 <table>
                     <tr>
                         <td>
-                    <p>Hi There,</p>
+                        <p>Hi {{ first_name|default:'there' }},</p>
                         </td>
                     </tr>
                     <tr>
@@ -160,18 +162,70 @@
         </tr>
 
         <tr>
-            <td>
-                <table>
+            <tr>
+                <table style="background-color: #3a3a3a;
+                 color: #ffffff; font-family: 'Poppins', sans-serif;" >
             <tr>
                 <td>
-            <p style="text-align: left; margin: 0; padding-left: 30px;">
-            Want a little guidance? Reply and tell us what you’re looking for in your routine.
-            </p>
+                <p style="text-align: left; margin: 0; padding-left: 30px;">
+                Want a little guidance? Reply and tell us what you’re looking for in your routine.
+                </p>    
                 </td>
             </tr>
-                </table>
-            </td>
-        </tr>
+            <tr>
+                <td>
+                <p style="text-align: center;">
+                    Follow Us On</p>
+                </td>
+            </tr>
+
+            <tr>
+                <td align="center">
+                    <a href="#">
+                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742756/x-white_aybwfy.png" alt="Twitter Icon" 
+                        style="max-width: 22px; height: auto;"
+                        >
+                    </a>
+                <a href="#">
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742780/fb-white_hhkdjq.png" alt="Facebook Icon"
+                        style="max-width: 26px; height: auto;">
+                </a>
+            <a href="#">
+                <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/ig-white_ayqyeh.png" alt="Instagram Icon"
+                    style="max-width: 26px; height: auto;">
+            </a>
+            <a href="#">
+                <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/linkedin-white_ejyqi6.png" alt="Twitter Icon"
+                    style="max-width: 26px; height: auto;">
+            </a>
+                </td>
+            </tr>
+            </tr>
+            <tr>
+                <td>
+                    <p style="text-align: center;">
+                        You’re receiving this because you signed up for NOVA SKIN updates.
+                    </p>
+                </td>
+            </tr> 
+            <tr>
+                <td>
+                <p style="text-align: center; font-weight: bold;">
+                    <a href="{% manage_preferences_link %}" style="color: #FFFFFF; text-decoration: none; padding-right: 10px; margin: 0;">
+                        Manage preferences
+                    </a>
+
+                <a href="{% unsubscribe_link %}" style="color: #FFFFFF; 
+                text-decoration: dashed;">
+                    Unsubscribe
+                </a>
+
+                </p>
+                </td>
+            </tr>
+         </table>
+    
+      
     </table>
    </center>
 </body>
